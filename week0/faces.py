@@ -1,5 +1,5 @@
 # CS50P problem set 0 - Making Faces (2026-11-26)
-# replace :) with 🙂 and :( with a sad face
+# replace :) with 🙂 and :( with 🙁
 
 
 def main():
@@ -8,7 +8,12 @@ def main():
 
 
 def convert(text):
-    return text.replace(":)", "🙂").replace(":(", "😢")
+    return text.replace(":)", "🙂").replace(":(", "🙁")
 
 
 main()
+
+
+
+
+
