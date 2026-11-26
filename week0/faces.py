@@ -12,8 +12,3 @@ def convert(text):
 
 
 main()
-
-
-
-
-
